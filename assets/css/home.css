@@ -95,12 +95,19 @@
         gap: 10px;
 
         & button{
+            width: 30px;
+            height: 30px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
             background: #ddd;
             font-weight: 700;
             color: rgb(0, 0, 0);
             border: none;
             padding: 0.6rem 0.8rem;
             border-radius: 100%;
+            box-shadow: 2px 4px 6px #0000004b;
+            cursor: pointer;
         }
     }
 }
