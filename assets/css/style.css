@@ -1,0 +1,123 @@
+*{
+    padding: 0%;
+    margin: 0%;
+    box-sizing: border-box;
+    text-decoration: none;
+    list-style: none;
+}
+
+:root{
+    --black: hsl(0 0 1%);
+    --black2: hsl(0 0 10%);
+    --lyt: hsl(0 0 95%);
+    --Grey-t: hsl(0 0 60%); 
+}
+
+@font-face {
+    font-family: "inter";
+    src: url(../fonts/InterDisplay-Regular.woff2);
+}
+
+body{
+    background: hsl(0 0 2%);
+    color: var(--Grey-t);
+    font-family: "inter",sans-serif;
+    font-size: 16px;
+}
+
+.icky-cont{
+    width: 180px;
+    display: flex;
+    align-items: center;
+}
+
+.icky-cont2{
+    width: 200px;
+    display: flex;
+    align-items: center;
+}
+
+.icky-cont a,.icky-cont2 a{
+    width: 100%;
+    text-align: center;
+    padding: 12px 24px;
+    border: 1px solid var(--lyt);
+    color: var(--lyt);
+    border-radius: 24px;
+}
+
+.icky{
+    width: 50px;
+    height: 40px;
+    padding: 4px;
+    border: 2px solid var(--lyt);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 100%;
+    transform: rotate(-45deg);
+    color: black;
+    background: var(--lyt);
+    transition: transform 0.5s ease;
+}
+
+.icky-cont:hover .icky,.icky-cont2:hover .icky{
+    transform: rotate(0deg);
+}
+
+img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* cta-btn */
+.cta-btn{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    color: var(--lyt);
+    padding: 6px 14px;
+    border: 1px solid var(--lyt);
+    border-radius: 24px;
+
+    .icko{
+        background: var(--lyt);
+        color: var(--black2);
+        width: 30px;
+        height: 30px;
+        transform: rotate(-45deg);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        border-radius: 100%;
+        font-weight: 700;
+        transition: transform 0.5s ease-in-out;
+    }
+}
+
+.cta-btn:hover .icko{
+    transform: rotate(360deg);
+}
+
+
+
+/* .lay out classes */
+
+.ht-sp{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.fl-c{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.fl{
+    display: flex;
+}

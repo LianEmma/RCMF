@@ -1,0 +1,182 @@
+header{
+    width: 100%;
+    position: fixed;
+    z-index: 999;
+
+    nav{
+        width: 100%;
+        padding: 0.5rem 2rem;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        position: relative;
+
+        .logo{
+            color: var(--lyt);
+        }
+        .logo span{
+            background: orange;
+            color: aliceblue;
+            padding: 0.4rem;
+            border-radius: 4px;
+        }
+
+        .links{
+            background-color: hsla(0, 0%, 10%, 0.123);
+            color: aliceblue;
+            padding: 0.8rem 2rem;
+            border-radius: 24px;
+            backdrop-filter: blur(7px);
+
+            a{
+                color: aliceblue;
+                padding: 0.5rem;
+            }
+        }
+
+        .nav-cta{
+            display: flex;
+            align-items: center;
+
+            & a{
+                background: aliceblue;
+                color: var(--black);
+                font-weight: 700;
+                padding: 0.4rem 1rem;
+                border-radius: 24px;
+            }
+
+            & a:hover .icky{
+                transform: rotate(0deg);
+                background: red;
+            }
+
+            .icky{
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                background: var(--lyt);
+                color: var(--black);
+                font-weight: 700;
+            }
+        }
+
+        /* .bars */
+        .bars{
+            position: absolute;
+            right: 30px;
+            margin-top: -120px;
+            display: flex;
+            flex-direction: column;
+            gap: 5px;
+            padding: 0.4rem 0.4rem;
+            border-radius: 4px;
+            border: 1px solid var(--lyt);
+
+            & p{
+                width: 20px;
+                height: 1px;
+                background: #ddd;
+            }
+        }
+
+    }
+
+
+    /* nav-small{} */
+    .nav-small{
+        width: 100%;
+        height: 100vh;
+        background: #dddddd38;
+        backdrop-filter: blur(7px);
+        position: fixed;
+        top: 0%;
+        left: -200%;
+
+        .nav-sm-holder{
+            width: 50%;
+            height: 100vh;
+            padding: 24px;
+            display: flex;
+            flex-direction: column;
+            gap: 30px;
+            background: #dddddd13;
+
+            .n-sm-top{
+                width: 100%;
+                display: flex;
+                align-items: center;
+                justify-content: space-between;
+                gap: 5px;
+                border-bottom: 1px solid #dddddd56;
+                padding-bottom: 1rem;
+
+                .logo{
+                    width: 100%;
+
+                    p{
+                        display: flex;
+                        align-items: center;
+                        gap: 5px;
+
+                        span{
+                            background: orange;
+                            color: var(--lyt);
+                            padding: 0.2rem;
+                            border-radius: 4px;
+                        }
+                    }
+                }
+
+                .close {
+                    display: flex;
+                    flex-direction: column;
+                    gap: 5px;
+                    border: 1px solid var(--lyt);
+                    border-radius: 4px;
+                    padding: 0.5rem;
+
+                    p{
+                        width: 20px;
+                        height: 1px;
+                        background: var(--lyt);
+
+                        &:nth-child(1){
+                            transform: rotate(45deg);
+                        }
+
+                        &:nth-child(2){
+                            transform: rotate(-45deg);
+                        }
+                    }
+                }
+            }
+        }
+
+
+        .n-sm-links{
+            display: flex;
+            gap: 10px;
+            flex-direction: column;
+
+            a{
+                color: var(--lyt);
+            }
+        }
+    }
+}
+
+@media screen and (max-width: 780px) {
+    .links{
+        display: none;
+    }
+
+    .nav-cta{
+        display: none !important;
+        background: red;
+    }
+
+    .bars{
+        margin-top: 0% !important;
+    }
+}

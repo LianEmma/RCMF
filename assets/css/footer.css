@@ -1,0 +1,33 @@
+
+
+footer{
+    width: 100%;
+    padding: 0rem 2rem;
+
+    .f-cont{
+        width: 100%;
+        background: var(--black2);
+        padding: 24px;
+
+        .f-links{
+            width: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            a{
+                color: var(--lyt);
+            }
+        }
+
+        .copy-ryt,.logo{
+            width: 50%;
+        }
+
+        .copy-ryt{
+            display: flex;
+            align-items: end;
+            justify-content: right;
+        }
+    }
+}

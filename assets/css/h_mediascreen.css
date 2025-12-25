@@ -1,0 +1,248 @@
+/* ================================
+   GLOBAL SAFETY
+================================ */
+*{
+    box-sizing: border-box;
+}
+
+/* ================================
+   LARGE TABLETS (≤ 1024px)
+================================ */
+@media (max-width: 1024px){
+
+
+    /* ABOUT */
+    .about{
+        height: auto;
+    }
+
+    .about .abt-l,
+    .about .abt-r{
+        height: auto;
+    }
+
+    /* EXPERTISE */
+    .exp-slider{
+        width: 100%;
+        /* flex-direction: row !important; */
+    }
+    .expertise .exp-slider-container .exp-slider-cont{
+        width: 70%;
+    }
+
+    .exp-slide{
+        width: 80% !important;
+        padding: 2rem !important;
+        /* background: red !important; */
+    }
+
+    /* OUR WORK */
+    #Our-Work .ow-gallery{
+        flex-wrap: wrap;
+    }
+
+    #Our-Work .ow-gallery .ga-img{
+        width: 50%;
+        height: 320px;
+    }
+
+    /* AWARDS */
+    .awards{
+        height: auto;
+    }
+
+    .awards .awds{
+        flex-direction: column;
+    }
+
+    .awards .awd-r{
+        width: 100%;
+        min-height: 300px;
+    }
+}
+
+/* ================================
+   TABLETS & SMALL LAPTOPS (≤ 768px)
+================================ */
+@media (max-width: 768px){
+
+    .ht-sp{
+        flex-direction: column;
+        align-items: flex-start;
+        justify-content: left;
+        gap: 30px;
+    }
+
+    h2{
+        font-size: 1.75rem !important;
+    }
+
+    /* ABOUT */
+    .about{
+        padding: 3rem 1.5rem;
+    }
+
+    .about .abt-l-foot p{
+        width: 100%;
+    }
+
+    /* EXPERTISE */
+    /* .expertise{
+        height: 100vh !important;
+    } */
+    .expertise .exp-top-left h2{
+        width: 100%;
+        font-size: 2.2rem;
+    }
+
+    .exp-slider-container{
+        width: 100% !important;
+        flex-direction: column;
+        height: 100vh !important;
+    }
+
+    .exp-slider-cont{
+        width: 100% !important;
+        height: 50vh !important;
+    }
+
+    .exp-slider{
+        width: 100%;
+        height: 20vh !important;
+        align-items: baseline !important;
+        justify-content: flex-end !important;
+        flex-direction: row !important;
+        margin-top: 30%;
+    }
+
+     .exp-slide{
+        width: 90% !important;
+        left: 0%;
+    }
+
+    /* OUR WORK */
+    #Our-Work{
+        padding: 4rem 1.5rem;
+        height: fit-content !important;
+    }
+
+    #Our-Work .ow-t-l h2{
+        width: 100%;
+        font-size: 2.2rem;
+    }
+
+    #Our-Work .ow-gallery{
+        flex-direction: column;
+    }
+
+    #Our-Work .ow-gallery .ga-img{
+        width: 100%;
+    }
+
+    #Our-Work .ow-gallery:hover .ga-img{
+        width: 100%;
+    }
+
+    /* AWARDS */
+    .awards .awd-top h2{
+        text-align: left;
+    }
+
+    .awards .awd-r .awd-01-det{
+        position: relative;
+    }
+
+    /* CTA */
+    .cta-main .cta-holder{
+        height: auto;
+    }
+
+    .cta-main .cont-l h2{
+        font-size: 2.2rem;
+        flex-wrap: wrap;
+    }
+}
+
+/* ================================
+   MOBILE PHONES (≤ 480px)
+================================ */
+@media (max-width: 480px){
+
+    /* HERO */
+    .hero{
+        padding: 1rem;
+    }
+
+    .hero .h-slider .hslide:nth-child(1) h2{
+        font-size: 2rem;
+    }
+
+    /* ABOUT */
+    .about{
+        padding: 2.5rem 1rem;
+    }
+
+    .about .abt-r h2{
+        font-size: 2rem;
+    }
+
+    /* EXPERTISE */
+    .expertise{
+        padding: 3rem 1rem;
+    }
+
+    .expertise .exp-top-left h2{
+        font-size: 2rem;
+    }
+
+    .exp-slider{
+        width: 100%;
+        height: 20vh !important;
+        align-items: baseline !important;
+        justify-content: flex-end !important;
+        flex-direction: row !important;
+        margin-top: 40%;
+    }
+
+    /* OUR WORK */
+    #Our-Work .ow-t-l h2{
+        font-size: 2rem;
+    }
+
+    #Our-Work .ow-t-r{
+        align-items: flex-start;
+        text-align: left;
+    }
+
+    /* AWARDS */
+    .awards{
+        padding: 3rem 1rem;
+    }
+
+    .awards .awd-l .awd-01{
+        padding: 0.5rem !important;
+        display: flex;
+        align-items: center;
+        flex-direction: row;
+    }
+
+    /* CTA */
+    .cta-main{
+        padding: 1rem;
+    }
+
+    .cta-main .cont-l h2{
+        font-size: 1.9rem;
+    }
+}
+
+@media screen and (max-width: 373px) {
+    .exp-slider{
+        width: 100%;
+        height: 20vh !important;
+        align-items: baseline !important;
+        justify-content: flex-end !important;
+        flex-direction: row !important;
+        margin-top: 50%;
+    }
+}
